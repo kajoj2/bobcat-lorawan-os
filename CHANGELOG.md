@@ -1,7 +1,9 @@
 <!-- SPDX-License-Identifier: MIT -->
 # Changelog
 
-## Unreleased
+## 1.0.0 (2026-11-28)
+
+First stable release: install from the release page with the README's quick start.
 
 - Panel: an "SSH keys" card to add and remove the public keys that may log in as root, so a gateway flashed from a
   release image (which has no key in it) can be reached over SSH; the setup wizard's last step points to it.
